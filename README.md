@@ -43,7 +43,8 @@ scripts/elt_pipeline.py (Entry Point)
 Database (SQLite/PostgreSQL)
        |
        └───────────────► Airflow DAGs (airflow/dags/)
-                         Automates full pipeline execution ```
+                         Automates full pipeline execution
+```
 ---
 
 ## ⚙️ Components
@@ -89,27 +90,26 @@ Database (SQLite/PostgreSQL)
 ## 🔄 Execution Modes
 
 ### ▶ Manual Execution
-` ```bash
-python scripts/elt_pipeline.py `
+```bash
+python scripts/elt_pipeline.py
+```
 
-### ▶ **Airflow Execution** 
+### ▶ Airflow Execution
 
 Triggered via DAGs in:
-
 airflow/dags/
+### 📁 Project Structure
 
-### 📁 **Project Structure**
-scripts/        → ETL pipeline logic (extract, transform, load)
-airflow/dags/   → Workflow orchestration (Airflow)
-sql/            → SQL transformations
-data/           → Source datasets
-docker-compose.yml → Infrastructure setup
+scripts/              ETL pipeline logic (extract, transform, load)
+airflow/dags/         Workflow orchestration (Airflow)
+sql/                  SQL transformations
+data/                 Source datasets
+docker-compose.yml    Infrastructure setup
 
 ---
 
-## 🚀 **Outcome**
+## 🚀 Outcome
 
 This project demonstrates a production-style hybrid ELT system combining manual pipeline execution with automated orchestration, reflecting real-world data engineering workflows.
-
-
+ 
 ---
