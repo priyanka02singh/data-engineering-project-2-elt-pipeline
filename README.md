@@ -26,20 +26,15 @@ Airflow DAGs automate and manage pipeline execution:
 
 ```text
 CSV Data Source
-       |
-       v
+       ↓
 scripts/extract_data.py
-       |
-       v
+       ↓
 scripts/clean_data.py
-       |
-       v
+       ↓
 scripts/load_data.py
-       |
-       v
+       ↓
 scripts/elt_pipeline.py (Entry Point)
-       |
-       v
+       ↓
 Database (SQLite/PostgreSQL)
        |
        └───────────────► Airflow DAGs (airflow/dags/)
